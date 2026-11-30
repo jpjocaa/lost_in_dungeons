@@ -3,6 +3,7 @@ using UnityEngine.SceneManagement;
 
 public class Health : MonoBehaviour, IDamageable
 {
+    Hércules hercules = new Hércules();
     [SerializeField] public float Maxhealth;
     private float health;
     private LevelSystem levelSystem ;
@@ -30,7 +31,7 @@ public class Health : MonoBehaviour, IDamageable
 
     public void TakeDamage(float damage)
     {
-       health -= damage;
+       health -= damage * hercules.forca;
 
        if (health <= 0)
         {

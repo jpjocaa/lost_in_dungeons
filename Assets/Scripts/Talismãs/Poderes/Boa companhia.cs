@@ -3,14 +3,21 @@ using UnityEngine.AI;
 using System.Collections;
 using Unity.VisualScripting;
 
-public class Boacompanhia : MonoBehaviour
+public class Boacompanhia : MonoBehaviour , WeaponModel
 {
     public BoxCollider2D collider2d; 
     public MovingState movingstate;
     public Health health;
+    private bool Banana;
 
     public bool podeUsar = true;
     [SerializeField] public SpriteRenderer Bola;
+
+    public void Action()
+    {
+
+    }
+
 
     private void Awake()
     {
@@ -50,7 +57,12 @@ public class Boacompanhia : MonoBehaviour
         {
             podeUsar = false;
             Bola.enabled = true;
-            StartCoroutine(Repelir(1f,other.gameObject));
+            //StartCoroutine(Repelir(1f,other.gameObject));
+            Banana = true;
+        }
+        else
+        {
+            
         }
     }
 

@@ -820,6 +820,18 @@ MonoBehaviour:
   MaxHealth: 100
   BaseDamage: 5
   MoveSpeed: 15
+--- !u!114 &1176421448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1176421423}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: add7dd208e0e85c419c9dd08984af2ba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1517348513
 GameObject:
   m_ObjectHideFlags: 0
@@ -1380,6 +1392,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 317525102037275383, guid: 32f829a1eee656f4da21f2ebef36b6c4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1176421447}
+    - targetCorrespondingSourceObject: {fileID: 317525102037275383, guid: 32f829a1eee656f4da21f2ebef36b6c4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1176421448}
   m_SourcePrefab: {fileID: 100100000, guid: 32f829a1eee656f4da21f2ebef36b6c4, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

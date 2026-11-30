@@ -4,7 +4,7 @@ public class Hércules : MonoBehaviour
 {
     private int lvl = 0;
     public float forca;
-    public void Strangh()
+    public void Strenght()
     {
         //mudei coisas no código Health também
         if (lvl == 0)

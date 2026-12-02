@@ -2,7 +2,13 @@
 using UnityEngine;
 
 public class LevelSystem : MonoBehaviour
-{
+{ 
+
+    [Header("Benzão")]
+
+    [SerializeField] private BemOuMal VisaoDeMundo;
+
+
     [Header("Level")]
     [SerializeField] private int currentLevel = 1;
 
@@ -76,5 +82,6 @@ public class LevelSystem : MonoBehaviour
         currentLevel++;
 
         Debug.Log($"Subiu para o nível {currentLevel}!");
+        
     }
 }

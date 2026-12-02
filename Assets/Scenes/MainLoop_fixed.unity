@@ -181,6 +181,7 @@ MonoBehaviour:
   playerStats: {fileID: 1176421447}
   menu: {fileID: 302513836}
   health: {fileID: 1176421440}
+  powers: {fileID: 0}
 --- !u!4 &514731231 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7795344667181094186, guid: 32f829a1eee656f4da21f2ebef36b6c4, type: 3}
@@ -710,6 +711,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 161f49e772f6b6d4e8a752624dbd21b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  VisaoDeMundo: {fileID: 0}
   currentLevel: 1
   killsPerLevel: 5
   timeWindow: 15

@@ -11,7 +11,12 @@ public class BemOuMal : MonoBehaviour
     public bool subiu;
 
     Health health = new Health();
-    public void SubiuLvl()
+    public void awake()
+    {
+        StartCoroutine(visao(subiu));
+        subiu = true;
+    }
+    public void Balancear()
     {
         if (dobem > domal)
         {
@@ -26,11 +31,10 @@ public class BemOuMal : MonoBehaviour
             return;
         }
     }
-    IEnumerator visao(bool subiu) 
+    public IEnumerator visao(bool subiu) 
     {
         yield return new WaitUntil(() => subiu == true);
-
-        SubiuLvl();
+        Balancear();
         
         subiu = false;
     }

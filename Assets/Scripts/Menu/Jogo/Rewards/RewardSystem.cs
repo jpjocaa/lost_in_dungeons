@@ -7,6 +7,8 @@ public class RewardSystem : MonoBehaviour
     [SerializeField] private RewardMenu menu;
     [SerializeField] private Health health;
 
+    [SerializeField] private PowerModel powers;
+
     public void UpgradeDamage()
     {
         playerStats.BaseDamage += 5f;

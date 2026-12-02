@@ -6,13 +6,13 @@ using UnityEngine;
 
 public class ActionManeger : MonoBehaviour
 {
-    [SerializeField] private List<String> Arma = new List<String>();
+    [SerializeField] private List<IPowerModel> Power = new List<IPowerModel>();
 
     public void Update()
     {
-        foreach (sla armas in Arma)
+        foreach (IPowerModel poder in Power)
         {
-           Action();
+           poder.Action();
         }
     }
 }

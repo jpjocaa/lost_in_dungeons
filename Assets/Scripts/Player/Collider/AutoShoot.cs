@@ -65,12 +65,12 @@ public class AutoShooting : MonoBehaviour
             if (CompareTag("PlayerAutoShoot"))
             {
                 shooting.ShootDirection(firePoint,direction,shooter, stats.BaseDamage);
-                Debug.Log("Player Atirando");
+                
             }
             else if (CompareTag("EnemyAutoShoot"))
             {
                shooting.ShootDirection(firePoint,direction,shooter, 10); 
-               Debug.Log("Inimigo atirando");
+              
             }
             else
             {

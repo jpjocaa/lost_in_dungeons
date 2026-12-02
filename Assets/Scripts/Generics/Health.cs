@@ -31,7 +31,8 @@ public class Health : MonoBehaviour, IDamageable
 
     public void TakeDamage(float damage)
     {
-       health -= damage * hercules.forca;
+       health -= damage;
+       Debug.Log("ai");
 
        if (health <= 0)
         {

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public interface ActionModel
+public interface WeaponModel
 {
     public void Actions() 
     {

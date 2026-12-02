@@ -38,7 +38,7 @@ public class RewardSystem : MonoBehaviour
     {
         foreach(PowerModel arma in model)
         {
-            arma.powerobject.Actions();
+            //arma.powerobject.Actions();
         }
     }
 }

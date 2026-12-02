@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections.Generic;
 
 public class RewardSystem : MonoBehaviour
 {
@@ -6,6 +7,8 @@ public class RewardSystem : MonoBehaviour
     [SerializeField] private PlayerBaseStats playerStats;
     [SerializeField] private RewardMenu menu;
     [SerializeField] private Health health;
+
+    [SerializeField] private List<PowerModel> model = new List<PowerModel>();
 
     [SerializeField] private PowerModel powers;
 
@@ -31,4 +34,11 @@ public class RewardSystem : MonoBehaviour
         menu.CloseMenu();
     }
 
+    public void Teste()
+    {
+        foreach(PowerModel arma in model)
+        {
+            arma.powerobject.Actions();
+        }
+    }
 }

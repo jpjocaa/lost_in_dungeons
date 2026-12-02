@@ -4,15 +4,15 @@ using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class ActionManeger : MonoBehaviour
+public class WeaponManeger : MonoBehaviour
 {
-    [SerializeField] private List<IPowerModel> Power = new List<IPowerModel>();
-
+    [SerializeField] public List<WeaponModel> Arma = new List<WeaponModel>();
+    
     public void Update()
     {
-        foreach (IPowerModel poder in Power)
+        foreach (WeaponModel Poder in Arma)
         {
-           poder.Action();
+            Poder.Actions();
         }
     }
 }

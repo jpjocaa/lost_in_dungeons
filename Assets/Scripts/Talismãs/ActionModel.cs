@@ -1,9 +1,10 @@
 using UnityEngine;
 
-public class ActionModel
+public interface ActionModel
 {
     public void Actions() 
     {
         
     }
+   
 }

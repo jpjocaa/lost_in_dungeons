@@ -49,6 +49,7 @@ public class BulletMovement : MonoBehaviour
             damageable.TakeDamage(this.Damage);
             Destroy(gameObject);
         }
+        
 
         
     }

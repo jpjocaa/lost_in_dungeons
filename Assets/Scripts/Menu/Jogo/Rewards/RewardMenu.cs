@@ -3,9 +3,15 @@ using UnityEngine;
 public class RewardMenu : MonoBehaviour
 {
     [SerializeField] private GameObject rewardPanel;
+    [SerializeField] private RewardSystem reward;
 
     private bool MenuAberto;
 
+
+    private void Start()
+    {
+        reward = GetComponent<RewardSystem>();
+    }
     
 
     public void OpenMenu()
@@ -14,8 +20,10 @@ public class RewardMenu : MonoBehaviour
         if(MenuAberto) return;
 
         MenuAberto = true;
-        
+
+
         rewardPanel.SetActive(true);
+        reward.PrepareRewards();
         Time.timeScale = 0f;
     }
 

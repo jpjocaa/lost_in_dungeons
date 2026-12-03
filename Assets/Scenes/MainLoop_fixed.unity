@@ -181,6 +181,10 @@ MonoBehaviour:
   playerStats: {fileID: 1176421447}
   menu: {fileID: 302513836}
   health: {fileID: 1176421440}
+  model:
+  - {fileID: 11400000, guid: 399b5d2104a34904f90428fba2119f58, type: 2}
+  - {fileID: 11400000, guid: de9982143cd648645bd5936452b40097, type: 2}
+  - {fileID: 11400000, guid: 820a239fec48abb42a91fa1d95dd2307, type: 2}
   powers: {fileID: 0}
 --- !u!4 &514731231 stripped
 Transform:
@@ -822,6 +826,7 @@ MonoBehaviour:
   MaxHealth: 100
   BaseDamage: 5
   MoveSpeed: 15
+  Honor: 0
 --- !u!1 &1517348513
 GameObject:
   m_ObjectHideFlags: 0
